@@ -1,1 +1,171 @@
-Portfólio em construção ...
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franklin de Oliveira | Animador 2D</title>
+<style>
+  :root { --fundo:#fff8ef; --texto:#231f20; --destaque:#ff5a36; --card:#fff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:system-ui,sans-serif; background:var(--fundo); color:var(--texto); line-height:1.6; }
+  header, section, footer { max-width:960px; margin:auto; padding:24px 20px; }
+  header { display:flex; flex-wrap:wrap; gap:12px; justify-content:flex-end; align-items:center; }
+  nav a { color:var(--texto); text-decoration:none; margin-right:16px; }
+  nav a:hover, nav a:focus { color:var(--destaque); }
+  .hero { text-align:center; padding-top:48px; padding-bottom:48px; }
+  h1 { font-size:clamp(2rem,7vw,3.5rem); line-height:1.1; }
+  h2 { margin-bottom:16px; }
+  .bola { width:48px; height:48px; border-radius:50%; background:var(--destaque);
+          margin:60px auto 0; transform-origin:bottom; animation:pulo .6s infinite alternate; }
+  @keyframes pulo {
+    0%   { transform:translateY(0) scale(1.25,.75); animation-timing-function:ease-out; }
+    15%  { transform:translateY(-8px) scale(.9,1.1); animation-timing-function:ease-out; }
+    100% { transform:translateY(-60px) scale(1); }
+  }
+  @media (prefers-reduced-motion:reduce) { .bola { animation:none; } html { scroll-behavior:auto; } }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+  article { background:var(--card); border-radius:12px; overflow:hidden; box-shadow:0 4px 14px #0001; }
+  article iframe, .vazio { display:block; width:100%; aspect-ratio:16/9; border:0; background:#ddd; }
+  .vazio { display:grid; place-items:center; }
+  article[hidden] { display:none; }
+  .filtros { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px; }
+  .filtros button { font:inherit; padding:6px 16px; border-radius:30px; border:2px solid var(--texto);
+                    background:transparent; color:var(--texto); cursor:pointer; }
+  .filtros button[aria-pressed="true"] { background:var(--texto); color:#fff; }
+  article div { padding:14px 16px; }
+  .botao { display:inline-block; background:var(--texto); color:#fff; padding:10px 20px;
+           border-radius:30px; text-decoration:none; margin-top:12px; }
+  footer { text-align:center; font-size:.9rem; opacity:.7; }
+  .desenhos { margin:8px 0 24px; }
+  figure { background:var(--card); border-radius:12px; overflow:hidden; box-shadow:0 4px 14px #0001; text-align:center; }
+  figure img { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; }
+  figcaption { padding:10px; }
+  .reel { width:100%; aspect-ratio:16/9; max-height:85vh; background:#000; color:#fff; display:grid; place-items:center; }
+  .reel { grid-template:100% / 100%; }
+  .reel p { text-align:center; }
+  .reel iframe { width:100%; height:100%; min-height:0; border:0; }
+  .sobre { display:flex; flex-wrap:wrap; align-items:center; gap:24px; }
+  .foto { width:180px; height:180px; border-radius:50%; object-fit:cover; background:#ddd; }
+  .sobre p { flex:1 1 240px; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="#trabalhos">Trabalhos</a>
+    <a href="#processo">Processo</a>
+    <a href="#sobre">Sobre</a>
+  </nav>
+</header>
+
+<main>
+  <div class="reel" id="reel"><p>Demo reel em breve</p></div>
+
+  <section class="hero">
+    <h1>Franklin de Oliveira</h1>
+    <p>Animador 2D · Cut-Out e Frame-a-frame</p>
+    <p><a href="https://wa.me/5511982850059" target="_blank" rel="noopener" style="color:inherit">WhatsApp (11) 9-8285-0059</a> ·
+       <a href="mailto:franklindeoliveira@gmail.com" style="color:inherit; overflow-wrap:anywhere">franklindeoliveira@gmail.com</a></p>
+    <a class="botao" href="curriculo_franklin.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>
+    <div class="bola" aria-hidden="true"></div>
+  </section>
+
+  <section id="trabalhos">
+    <h2>Trabalhos</h2>
+    <div class="filtros" role="group" aria-label="Filtrar por técnica">
+      <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+      <button type="button" data-filtro="cutout" aria-pressed="false">Cut-Out</button>
+      <button type="button" data-filtro="frame" aria-pressed="false">Frame-a-frame</button>
+    </div>
+    <div class="grade" id="grade"></div>
+  </section>
+
+  <section id="processo">
+    <h2>Processo criativo</h2>
+    <h3>Design de personagem</h3>
+    <div class="grade desenhos">
+      <figure>
+        <a href="imagens/esboco.jpg" target="_blank"><img src="imagens/esboco.jpg" alt="Esboços" loading="lazy"></a>
+        <figcaption>Esboços</figcaption>
+      </figure>
+      <figure>
+        <a href="imagens/turnaround.jpg" target="_blank"><img src="imagens/turnaround.jpg" alt="Turnaround" loading="lazy"></a>
+        <figcaption>Turnaround</figcaption>
+      </figure>
+      <figure>
+        <a href="imagens/expressoes.jpg" target="_blank"><img src="imagens/expressoes.jpg" alt="Expressões" loading="lazy"></a>
+        <figcaption>Expressões</figcaption>
+      </figure>
+    </div>
+    <h3>Animação</h3>
+    <div class="grade desenhos">
+      <figure>
+        <a href="imagens/thumbnails.jpg" target="_blank"><img src="imagens/thumbnails.jpg" alt="Thumbnails" loading="lazy"></a>
+        <figcaption>Thumbnails</figcaption>
+      </figure>
+      <figure>
+        <a href="imagens/poses.jpg" target="_blank"><img src="imagens/poses.jpg" alt="Poses-chave" loading="lazy"></a>
+        <figcaption>Poses-chave</figcaption>
+      </figure>
+      <figure>
+        <a href="imagens/cleanup.jpg" target="_blank"><img src="imagens/cleanup.jpg" alt="Clean-up e cor" loading="lazy"></a>
+        <figcaption>Clean-up e cor</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <div class="sobre">
+      <img class="foto" src="imagens/foto.jpg" alt="Foto de Franklin de Oliveira">
+      <p>Conte quem você é, o que gosta de animar e quais ferramentas usa.</p>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Franklin de Oliveira</footer>
+<script>
+  // Cole aqui o link do seu demo reel no YouTube
+  const demoReel = "";
+  const idReel = (demoReel.match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+  if (idReel) {
+    document.getElementById("reel").innerHTML =
+      `<iframe src="https://www.youtube-nocookie.com/embed/${idReel}?autoplay=1&mute=1&loop=1&playlist=${idReel}&playsinline=1&rel=0"
+         title="Demo reel" referrerpolicy="strict-origin-when-cross-origin"
+         allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  }
+
+  // Cole o link do YouTube em "link". tecnica: "cutout" ou "frame"
+  const animacoes = [
+    { titulo: "Animação 1", tecnica: "cutout", link: "" },
+    { titulo: "Animação 2", tecnica: "cutout", link: "" },
+    { titulo: "Animação 3", tecnica: "frame",  link: "" },
+    { titulo: "Animação 4", tecnica: "frame",  link: "" }
+  ];
+  const nomes = { cutout: "Cut-Out", frame: "Frame-a-frame" };
+  const grade = document.getElementById("grade");
+
+  animacoes.forEach(a => {
+    const id = (a.link.match(/(?:youtu\.be\/|[?&]v=|shorts\/|embed\/)([\w-]{11})/) || [])[1];
+    const card = document.createElement("article");
+    card.dataset.tecnica = a.tecnica;
+    card.innerHTML = (id
+      ? `<iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${a.titulo}" loading="lazy"
+           referrerpolicy="strict-origin-when-cross-origin"
+           allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
+      : `<div class="vazio">Vídeo em breve</div>`)
+      + `<div><h3>${a.titulo}</h3><p>${nomes[a.tecnica]}</p></div>`;
+    grade.appendChild(card);
+  });
+
+  const botoes = document.querySelectorAll(".filtros button");
+  botoes.forEach(b => b.addEventListener("click", () => {
+    botoes.forEach(x => x.setAttribute("aria-pressed", x === b));
+    grade.querySelectorAll("article").forEach(c =>
+      c.hidden = b.dataset.filtro !== "todos" && c.dataset.tecnica !== b.dataset.filtro);
+  }));
+</script>
+</body>
+</html>
