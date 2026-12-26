@@ -16,15 +16,7 @@
   .hero { text-align:center; padding-top:48px; padding-bottom:48px; }
   h1 { font-size:clamp(2rem,7vw,3.5rem); line-height:1.1; }
   h2 { margin-bottom:16px; }
-  .bola { width:48px; height:48px; border-radius:50%; background:var(--destaque);
-          margin:60px auto 0; transform-origin:bottom; animation:pulo .6s infinite alternate; }
-  @keyframes pulo {
-    0%   { transform:translateY(0) scale(1.25,.75); animation-timing-function:ease-out; }
-    15%  { transform:translateY(-8px) scale(.9,1.1); animation-timing-function:ease-out; }
-    100% { transform:translateY(-60px) scale(1); }
-  }
-  @media (prefers-reduced-motion:reduce) { .bola { animation:none; } html { scroll-behavior:auto; } }
-  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+  .grade { display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:20px; }
   article { background:var(--card); border-radius:12px; overflow:hidden; box-shadow:0 4px 14px #0001; }
   article iframe, .vazio { display:block; width:100%; aspect-ratio:16/9; border:0; background:#ddd; }
   .vazio { display:grid; place-items:center; }
@@ -54,8 +46,8 @@
 
 <header>
   <nav>
-    <a href="#trabalhos">Trabalhos</a>
-    <a href="#processo">Processo</a>
+    <a href="#trabalhos">Animações</a>
+    <!--a href="#processo">Processo</a-->
     <a href="#sobre">Sobre</a>
   </nav>
 </header>
@@ -65,15 +57,15 @@
 
   <section class="hero">
     <h1>Franklin de Oliveira</h1>
-    <p>Animador 2D · Cut-Out e Frame-a-frame</p>
+    <p>Animador 2D · Frame-a-frame e cut-out com foco em atuação.</p>
+    <p>Vamos trabalhar juntos?:</p>
     <p><a href="https://wa.me/5511982850059" target="_blank" rel="noopener" style="color:inherit">WhatsApp (11) 9-8285-0059</a> ·
        <a href="mailto:franklindeoliveira@gmail.com" style="color:inherit; overflow-wrap:anywhere">franklindeoliveira@gmail.com</a></p>
-    <a class="botao" href="curriculo_franklin.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>
-    <div class="bola" aria-hidden="true"></div>
+    <a class="botao" href="curriculo_franklin.pdf" target="_blank" rel="noopener">Currículo (PDF)</a>    
   </section>
 
   <section id="trabalhos">
-    <h2>Trabalhos</h2>
+    <h2>Animações</h2>
     <div class="filtros" role="group" aria-label="Filtrar por técnica">
       <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
       <button type="button" data-filtro="cutout" aria-pressed="false">Cut-Out</button>
@@ -82,7 +74,7 @@
     <div class="grade" id="grade"></div>
   </section>
 
-  <section id="processo">
+  <!--section id="processo">
     <h2>Processo criativo</h2>
     <h3>Design de personagem</h3>
     <div class="grade desenhos">
@@ -114,18 +106,22 @@
         <figcaption>Clean-up e cor</figcaption>
       </figure>
     </div>
-  </section>
+</section-->
 
   <section id="sobre">
     <h2>Sobre</h2>
     <div class="sobre">
-      <img class="foto" src="imagens/perfil.png" alt="Foto de Franklin de Oliveira">
-      <p>Conte quem você é, o que gosta de animar e quais ferramentas usa.</p>
+      <img class="foto" src="perfil.png" alt="Foto de Franklin de Oliveira">
+      <p>Meu nome é Franklin de Oliveira, sou animador 2d com foco em atuação. Gosto muito de desenhar, procuro alinhar o uso da técnica frame-a-frame com o cut-out a fim de buscar um equilíbrio que melhor atenda as demandas do projeto. Utilizo o Toom Boom Harmony como principal ferramenta de animação.</p>
+      <ul>
+        <li>Dez/2026 - atual: Curso online de Animação 2D na Animact Escola (<a href="https://www.youtube.com/@animactstudioescola">https://www.youtube.com/@animactstudioescola</a>)</li>
+        <li>Jan/2025 - Dez/2025: Curso presencial de Desenho na escola Quanta Academia de Artes (<a href="https://quantaacademia.com/curso/curso-de-desenho-anual-presencial">https://quantaacademia.com/curso/curso-de-desenho-anual-presencial</a>)</li>
+      </ul>      
     </div>
   </section>
 </main>
 
-<footer>©2026 Franklin de Oliveira</footer>
+<footer>©2026 Franklin de Oliveira - Animador 2D</footer>
 <script>
   // Cole aqui o link do seu demo reel no YouTube
   const demoReel = "";
