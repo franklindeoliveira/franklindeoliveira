@@ -145,7 +145,8 @@ content="Portfólio de Franklin de Oliveira, animador 2D especializado em anima�
       <div class="bio">
         <p>Meu nome é Franklin de Oliveira e sou animador 2D, com foco em atuação e animação de personagens.</p>
         <p>Trabalho com as técnicas frame-a-frame e cut-out, buscando combinar as possibilidades de cada uma para atender às necessidades narrativas e visuais de cada projeto.</p>
-        <p>Utilizo o Toon Boom Harmony como principal ferramenta de trabalho e estou em constante aprimoramento das minhas habilidades em desenho, animação e atuação de personagens.</p>
+        <p>Utilizo o Toon Boom Harmony como principal ferramenta de trabalho, além de possuir experiência com OpenToonz e Tahoma2D.</p>
+        <p>Estou em constante aprimoramento das minhas habilidades em desenho, animação e atuação de personagens.</p>
         <ul>
           <li>Dez/2026 - atual: Curso online, com aulas ao vivo, de Animação 2D na <a href="https://www.youtube.com/@animactstudioescola" target="_blank" rel="noopener">Animact Escola</a>.</li>
           <li>Jan/2025 - Dez/2025: Curso presencial de Desenho na <a href="https://quantaacademia.com/curso/curso-de-desenho-anual-presencial" target="_blank" rel="noopener">Quanta Academia de Artes</a>.</li>
@@ -174,13 +175,13 @@ content="Portfólio de Franklin de Oliveira, animador 2D especializado em anima�
 
   // Cole o link do YouTube em "link". tecnica: "cutout" ou "frame".
   const animacoes = [
-    { titulo: "Soldado", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", link: "https://www.youtube.com/watch?v=kz4WN-zc6yE" },
-    { titulo: "Lenhador", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", link: "https://www.youtube.com/watch?v=n13Jl8cctJI" },
-    { titulo: "Paçoca e Jiló: Haja paciência", atividades: "Animação · Design de personagem · Roteiro e direção de atuação · Colorização", tecnica: "frame", link: "https://www.youtube.com/watch?v=XrUNozwDoeM" },
-    { titulo: "A menina e o sapo", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", link: "https://www.youtube.com/watch?v=-F8y-DVEH-k" },
-    { titulo: "Criatura", atividades: "Animação · Design de personagem · Roteiro e direção de atuação · Colorização", tecnica: "cutout", link: "https://www.youtube.com/watch?v=RV4dV8ajWcE" },
-    { titulo: "Gool", atividades: "Animação · Design de personagem · Roteiro e direção de atuação · Colorização", tecnica: "frame", link: "https://www.youtube.com/watch?v=e9y9N-LqEwA" },
-    { titulo: "Caminhando", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", link: "https://www.youtube.com/watch?v=uVcZpIYy1uI" }
+    { titulo: "Soldado", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", software: "Toon Boom Harmony", link: "https://www.youtube.com/watch?v=kz4WN-zc6yE" },
+    { titulo: "Lenhador", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", software: "Toon Boom Harmony", link: "https://www.youtube.com/watch?v=n13Jl8cctJI" },
+    { titulo: "Paçoca e Jiló: Haja paciência", atividades: "Animação · Design de personagem · Roteiro e direção de atuação · Colorização", tecnica: "frame", software: "Tahoma 2D", link: "https://www.youtube.com/watch?v=XrUNozwDoeM" },
+    { titulo: "A menina e o sapo", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", software: "Toon Boom Harmony", link: "https://www.youtube.com/watch?v=-F8y-DVEH-k" },
+    { titulo: "Criatura", atividades: "Animação · Design de personagem · Roteiro e direção de atuação · Colorização", tecnica: "cutout", software: "Toon Boom Harmony", link: "https://www.youtube.com/watch?v=RV4dV8ajWcE" },
+    { titulo: "Gool", atividades: "Animação · Design de personagem · Roteiro e direção de atuação · Colorização", tecnica: "frame", software: "Tahoma 2D", link: "https://www.youtube.com/watch?v=e9y9N-LqEwA" },
+    { titulo: "Caminhando", atividades: "Animação · Design de personagem · Roteiro e direção de atuação", tecnica: "frame", software: "OpenToonz", link: "https://www.youtube.com/watch?v=uVcZpIYy1uI" }
   ];
 
   const nomes = { cutout: "Cut-Out", frame: "Frame-a-frame" };
@@ -195,7 +196,7 @@ content="Portfólio de Franklin de Oliveira, animador 2D especializado em anima�
            referrerpolicy="strict-origin-when-cross-origin"
            allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`
       : `<div class="vazio">Vídeo em breve</div>`)
-      + `<div><h3>${a.titulo}</h3><p>${nomes[a.tecnica]}</p><small>${a.atividades}</small></div>`;
+      + `<div><h3>${a.titulo}</h3><p>${nomes[a.tecnica]} · ${a.software}</p><small>${a.atividades}</small></div>`;
     grade.appendChild(card);
   });
 
